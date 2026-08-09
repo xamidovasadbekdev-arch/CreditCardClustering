@@ -1,0 +1,45 @@
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+lock_files/
+.tmp*
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+pyenv/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data and Large Files
+data/
+*.csv
+*.parquet
+*.jsonl
+*.pickle
+*.pkl
+*.npy
+*.npz
+
+# ML Models and Weights
+models/
+checkpoints/
+*.h5
+*.pth
+*.pt
+*.onnx
+*.ckpt
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
